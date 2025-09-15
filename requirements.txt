@@ -1,0 +1,2 @@
+# No external dependencies required for core app
+# For building exe: pyinstaller
